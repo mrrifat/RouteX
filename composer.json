@@ -1,4 +1,6 @@
 {
+    "name": "routex/routex-panel",
+    "description": "RouteX - Next Generation Proxy Management Panel",
     "require": {
         "php": "^8.2",
         "ext-bcmath": "*",
