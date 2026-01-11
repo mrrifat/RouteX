@@ -1,0 +1,19 @@
+:root {
+  --routex-primary: #3b82f6;
+  --routex-secondary: #06b6d4;
+  --routex-navy: #1e3a8a;
+}
+
+.routex-logo {
+  max-height: 40px;
+  width: auto;
+}
+
+.navbar-brand-image {
+  height: 36px;
+  width: auto;
+}
+
+.routex-footer {
+  color: var(--routex-navy);
+}

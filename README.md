@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="public/images/uim-logo-round_192x192.png" alt="logo" width="150" height="150" />
+  <img src="public/assets/logo/routex-logo.png" alt="RouteX Logo" width="150" height="150" />
 </div>
 
-<h1 align="center">SSPanel UIM</h1>
+<h1 align="center">RouteX</h1>
 
 <p align="center">
   <em>Across the Great Wall we can reach every corner in the world</em>
@@ -82,9 +82,9 @@
 
 ## 简介 | Introduction
 
-SSPanel-UIM 是一个基于 PHP 的多功能代理服务管理系统，专为 Shadowsocks(2022) / V2Ray / Trojan / TUIC 等协议设计，提供完善的用户管理、节点管理、财务系统等功能。
+RouteX 是一个基于 PHP 的多功能代理服务管理系统，专为 Shadowsocks(2022) / V2Ray / Trojan / TUIC 等协议设计，提供完善的用户管理、节点管理、财务系统等功能。
 
-SSPanel-UIM is a PHP-based multi-purpose proxy service management system designed for Shadowsocks(2022) / V2Ray / Trojan / TUIC protocols, providing comprehensive user management, node management, financial system and more.
+RouteX is a PHP-based multi-purpose proxy service management system designed for Shadowsocks(2022) / V2Ray / Trojan / TUIC protocols, providing comprehensive user management, node management, financial system and more.
 
 ## 特性 | Features
 
@@ -159,13 +159,13 @@ SSPanel-UIM is a PHP-based multi-purpose proxy service management system designe
 完整的安装和使用文档请访问：
 For complete installation and usage documentation, please visit:
 
-📚 [SSPanel-UIM 文档 | Documentation](https://docs.sspanel.io)
+📚 [RouteX 文档 | Documentation](https://docs.sspanel.io)
 
 ## 社区 | Community
 
 - Telegram 频道 | Telegram Channel: [@sspanel_Uim](https://t.me/sspanel_Uim)
 - Telegram 群组 | Telegram Group: [@SSUnion](https://t.me/SSUnion)
-- GitHub 讨论 | GitHub Discussions: [SSPanel-UIM/Discussions](https://github.com/Anankke/SSPanel-UIM/discussions)
+- GitHub 讨论 | GitHub Discussions: [RouteX/Discussions](https://github.com/Anankke/SSPanel-UIM/discussions)
 
 ## 贡献 | Contributing
 
@@ -196,4 +196,4 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) file for 
 
 ---
 
-<p align="center">Made with ❤️ by SSPanel-UIM Team</p>
+<p align="center">Made with ❤️ by RouteX Team</p>
